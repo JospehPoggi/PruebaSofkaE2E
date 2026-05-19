@@ -1,0 +1,11 @@
+**Conclusiones de la Prueba Automatizada**
+
+Se realizó la automatización del flujo de compra en la página Demoblaze utilizando Playwright, validando correctamente el proceso desde la selección del producto hasta la generación de la orden de compra.
+
+Durante las ejecuciones realizadas, el flujo respondió de manera estable y permitió completar la compra sin inconvenientes. Además, se verificó correctamente la generación de la captura de pantalla como evidencia del resultado obtenido.
+
+La automatización permitió reducir la ejecución manual de pruebas y facilitar la validación repetitiva del proceso de compra, asegurando que el comportamiento principal de la aplicación funcione de forma correcta.
+
+**Recomendación**
+
+Agregar más escenarios de prueba, como validaciones de datos incorrectos, manejo de errores y pruebas en distintos navegadores para ampliar la cobertura de validación.
